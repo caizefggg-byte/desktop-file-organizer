@@ -3,6 +3,7 @@ import shutil
 import argparse
 from pathlib import Path
 
+
 def organize_files(path, dry_run=False):
     """
     根据文件扩展名整理目标文件夹
@@ -50,6 +51,7 @@ def organize_files(path, dry_run=False):
                 print(f'[模拟] 未归类的文件: {item}')
 
     return moved_files
+
 
 if __name__ == "__main__":
     # 设置命令行参数
